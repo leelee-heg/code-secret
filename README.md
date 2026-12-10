@@ -217,6 +217,10 @@ Cet essai sur appareil physique est un retour utilisateur, distinct des contrôl
 
 Sources techniques consultées pour cette étape : [installation PWA (MDN)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable), [invitation d’installation (MDN)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/How_to/Trigger_install_prompt), [identité du manifeste (MDN)](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/id), [cycle de vie du service worker (web.dev)](https://web.dev/articles/service-worker-lifecycle) et [ajout à l’écran d’accueil sur iPhone (Apple)](https://support.apple.com/guide/iphone/bookmark-a-website-iph42ab2f3a7/ios).
 
+### Retour sur le jeu d'une camarade
+
+J'ai testé le jeu d'une camarade. La sélection des couleurs est facile. L'indice "1 bien placé" n'a pas d'erreur d'accord contrairement au mien où il a fallu faire une correction car il avait un "s" à "placée" lorsqu'il s'agissait d'une seule couleur. Les indices fonctionnent et restent visibles dans l'historique. Lors d'une défaite, le code secret est révélé. S'il manque une proposition de couleur, le jeu me l'indique sans me faire perdre d'essai.
+
 ## Une correction expliquée
 
 **Avant** (`a7b1e6c`, preuve enregistrée dans `0fd7f2e`) : choisir vert–violet–vert–violet et valider affichait **V V V V** dans l’historique. Impossible de distinguer ces deux couleurs par leur symbole seul.
