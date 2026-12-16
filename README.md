@@ -62,6 +62,8 @@ Exemple : secret rouge–rouge–bleu–vert, proposition rouge–bleu–rouge�
 
 Nous conservons une application statique en HTML, CSS et JavaScript, sans framework ni compilation : cela suffit au jeu et à GitHub Pages. Le moteur est séparé de l’affichage pour tester ses règles avec un secret connu, sans modifier le hasard du jeu visible. Cette décision proposée avec Codex est à relire et à expliquer personnellement lors de la reprise.
 
+J’ai retenu la proposition de Codex d’afficher « V » pour le vert et « Vi » pour le violet, afin de distinguer les deux couleurs dans l’historique même sans se fier à la couleur des pions.
+
 | Fichier | Rôle |
 | --- | --- |
 | `index.html`, `style.css` | Structure, version et adaptation aux petits écrans |
