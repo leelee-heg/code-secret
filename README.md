@@ -43,6 +43,7 @@ L’objet `window.codeSecretTest` expose `getConfig()`, `getState()`, `startGame
 Le mode test démarre sans partie active. L’API et l’interface agissent sur la même partie.
 
 Le banc publié a validé 18 groupes de contrôles, dont T01 à T09, le 25 novembre 2026 sur le commit `bb2cfe7`.
+Le **18 décembre 2026**, la suite renforcée de **21 groupes** et les contrôles de synchronisation avec l’interface ont également réussi sur GitHub Pages, après le déploiement de `581f8e2`. Le [relevé J2](docs/preuves/tests-jalon-2.txt) décrit cette vérification.
 [Contrat API 0.2](https://docs.google.com/document/d/1hxqc3QfG0PTknulNIisBvg-0h0W7CjRe6eHC1q_jBYU/edit) · [Banc publié](https://leelee-heg.github.io/code-secret/tests-api.html) · [Relevé de publication](docs/preuves/api-0.2-publication.txt)
 
 ## Vérifications du jeu et de l’API
@@ -61,7 +62,7 @@ Le [rapport complet des tests du jeu et de l’API](docs/rapport-tests-api-jeu.m
 
 | Vérification | Attendu | Résultat consigné |
 | --- | --- | --- |
-| 21 groupes API, dont T01–T09 | Configuration et copies indépendantes, refus sans essai, historique stable, redémarrage et victoire possible à chacun des dix essais | Tous réussis le 2 décembre, puis le 18 décembre dans Node.js et le navigateur local |
+| 21 groupes API, dont T01–T09 | Configuration et copies indépendantes, refus sans essai, historique stable, redémarrage et victoire possible à chacun des dix essais | Tous réussis le 2 décembre localement ; le 18 décembre dans Node.js, le navigateur local et sur GitHub Pages |
 | 1 679 616 paires secret–proposition sur les six couleurs | Indices égaux à un calcul indépendant, compteur et état cohérents | Toutes réussies dans Node.js le 2 décembre, puis le 18 décembre avec Node.js 24.24.0 |
 | Interface et API sur la même partie | Actions dans les deux sens, compteur et historique synchronisés, victoire et défaite au dixième essai | Réussis dans le navigateur local le 2 décembre, puis le 18 décembre ; aucun débordement à 320 et 390 px. Deux exécutions successives consignées le 2 décembre |
 | Fenêtre à 412 px dans le navigateur intégré à Codex | Commandes utilisables, indices et historique conservés, aucun débordement horizontal | Vérifié le 26 novembre ; ce contrôle est distinct de l’essai sur téléphone physique |

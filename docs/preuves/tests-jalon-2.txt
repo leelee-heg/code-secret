@@ -36,6 +36,18 @@ Navigateur intégré, tests-api.html servi sur 127.0.0.1:8769
 - Accords du résumé vérifiés pour 0/0, 2/2 et 1/1.
 - Résultat : « SUCCÈS : API et interface synchronisées. »
 
+Vérification de la publication — 18 décembre 2026
+- Déploiement du commit 581f8e21dc396918e40e3095f5a362664429e584.
+- Page : https://leelee-heg.github.io/code-secret/tests-api.html?verification=581f8e2
+- Un premier chargement réutilisait l’ancienne suite de 18 groupes en cache.
+  Les URL des deux scripts du banc portent désormais v=final-20261218.
+- Après chargement du nouveau banc : les 21 groupes API réussissent,
+  ainsi que les contrôles API/interface, les fins de partie, les accords
+  et les largeurs de 320 et 390 px.
+- Résultat : « SUCCÈS : API et interface synchronisées. »
+- La suite exhaustive des 1 679 616 paires a été exécutée dans Node.js,
+  et non dans le navigateur du site publié.
+
 Périmètre
 - Aucun échec dans cette exécution.
 - Essai smartphone et vérification sur GitHub Pages documentés séparément.

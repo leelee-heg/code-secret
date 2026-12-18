@@ -25,6 +25,10 @@ Trois nouveaux groupes portent le total de 18 à 21. Ils vérifient la stabilit�
 
 Aucun échec de test n’a été constaté dans les exécutions locales consignées. La suite exhaustive a été exécutée dans Node.js. Les résultats du navigateur portent sur les scénarios partagés et sur l’interface. La nouvelle suite reste à vérifier sur GitHub Pages, avec l’outil de l’enseignant et sur des appareils physiques.
 
+### Complément pour le rendu du 18 décembre 2026
+
+Les 21 groupes API et les 1 679 616 paires ont été rejoués avec succès sous Node.js 24.24.0. Le banc renforcé a également réussi dans le navigateur local, puis sur GitHub Pages après le déploiement de `581f8e2` : 21 groupes, synchronisation API/interface, fins de partie, accords et largeurs de 320 et 390 px. Les scripts du banc portent un repère de version pour éviter de réutiliser l’ancienne suite en cache. Voir le [relevé J2](preuves/tests-jalon-2.txt). L’énumération exhaustive reste un contrôle local ; l’outil de l’enseignant n’a pas été exécuté.
+
 ## Reproduire les vérifications
 
 Depuis la racine du projet, avec Node.js 24, lancer `node tests.cjs` pour la suite complète ou `node tests.cjs --rapide` pour les scénarios sans l’énumération des paires. Les contrôles PWA se lancent avec `node tests-pwa.cjs`.
