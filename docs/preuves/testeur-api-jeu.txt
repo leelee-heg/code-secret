@@ -1,0 +1,26 @@
+Code secret — vérification locale du testeur, 2 décembre 2026
+
+Références consultées
+- Règles code-couleurs-1.0, énoncé édition 2.2
+- Contrat API 0.2, édition Google 1.5
+
+Node.js 24.22.3, commande node tests.cjs
+- Contrôles directs du moteur réussis.
+- 21 groupes de contrôles partagés API 0.2 réussis, dont T01–T09.
+- Quatre tirages par démarrage aléatoire, répétitions et tirages identiques acceptés.
+- 1 679 616 paires secret–proposition sur les six couleurs réussies.
+
+Navigateur intégré, tests-api.html servi sur 127.0.0.1
+- Deux exécutions successives via les boutons « Lancer les contrôles » puis
+  « Relancer les contrôles » (activé avec Entrée), avec le même journal de résultats.
+- API absente en mode normal, disponible avec test=1 et un autre paramètre.
+- Les 21 groupes partagés passent sur la partie affichée.
+- Saisie incomplète refusée, sélection modifiable avant validation, état relu
+  par l’API. Compteur, couleurs, indices et historique synchronisés.
+- Victoire et défaite au dixième essai depuis l’interface, validation désactivée.
+- Aucun débordement horizontal à 320 et 390 px dans ce navigateur.
+- Résultat affiché : « SUCCÈS : API et interface synchronisées. »
+
+Contrôles PWA existants (node tests-pwa.cjs) réussis.
+La nouvelle suite a été exécutée localement. GitHub Pages, l’outil enseignant
+et les appareils physiques ne font pas partie de ce relevé.

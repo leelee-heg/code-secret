@@ -1,0 +1,35 @@
+Code secret d’Amélie — relevé du 3 décembre 2026
+https://amelieheg.github.io/code_secret_1/
+
+Node.js 24.22.3 — scripts publics game.js et api.js
+21 groupes communs réussis, dont T01–T09.
+Tirages contrôlés : quatre par démarrage, répétitions et tirages identiques acceptés.
+Énumération via l’API : 1 679 616 paires sur les six couleurs réussies.
+
+Navigateur intégré — copie locale du HTML, du CSS et des scripts du jeu
+API absente en mode normal, présente avec ?autre=conserve&test=1.
+21 groupes communs réussis avec comparaison du compteur, de l’historique,
+des couleurs, des indices, des refus et de la disponibilité de validation.
+Proposition vide refusée depuis le plateau. Démarrage invalide sans effet sur l’écran.
+Secret imposé : rouge, rouge, rouge, rouge.
+Après neuf coups bleus, un dixième coup rouge à l’écran donne won et 10 essais.
+Après neuf coups bleus, un dixième coup bleu à l’écran donne lost et 10 essais.
+Validation bloquée après les deux fins. Secret visible dans les deux cas.
+Ni secret ni solution dans les états API. Redémarrage depuis le plateau réussi.
+Largeur utile et largeur de défilement : 305/320, 320/320 et 390/390 px.
+
+Navigateur intégré — site publié
+En mode test, proposition vide refusée et compteur à ESSAI 01 / 10.
+Proposition modifiée avant validation avec Entrée : rouge, rouge, rouge, bleu.
+Premier résultat : 1 bien placée, 0 mal placée. Compteur à ESSAI 02 / 10.
+Libellé d’accessibilité de l’historique : « 1 bien placées, 0 mal placées ».
+Répétition du même coup : mêmes indices, défaite au dixième et validation désactivée.
+Redémarrage avec Entrée : ESSAI 01 / 10 et emplacement 1 vide.
+Autre partie : dix propositions de quatre rouges, toutes à 0/0, puis défaite.
+Libellé du code affiché : « Code secret : vert, vert, orange, orange ».
+Le guide d’installation se déplie et présente Android, iPhone et ordinateur.
+
+SHA-256 des trois scripts publics utilisés pour les vérifications de jeu
+game.js  b77fe7ec05c79a6fda2ded8f90c441b59f4e58706db9deee7019c5b85a5fafd7
+api.js   bd88dd8353c566f7ab84501aa29ac0fc07fcc0b52ee2bbd89975ecc74cfd0e75
+app.js   ab663d0679d8efa1c8f0d7380afdd13446871f2bb0ca198386a4b4b8a3948983

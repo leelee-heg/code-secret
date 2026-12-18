@@ -1,0 +1,42 @@
+Vérifications du jalon 2 — 18 décembre 2026
+
+Version du jeu : 0.3.0, moteur et API identiques au commit
+6a54e70075371672079c6a898b411c67f6493040.
+Le rendu inclut la suite renforcée du 2 décembre, les rapports et le README complété.
+Environnement : serveur HTTP local et navigateur intégré à Codex.
+
+Premier passage du navigateur sur la base publiée (18 groupes)
+- Proposition vide : le message « Couleur non autorisée » s’affiche. Compteur 0/10.
+- T09 : après un secret rouge–rouge–bleu–vert et une proposition
+  rouge–bleu–rouge–rouge, getState() indique 1 bien placée, 2 mal placées et 1 essai.
+- Après dix propositions de quatre bleus face à quatre rouges : défaite à 10/10,
+  validation désactivée et code caché en mode test.
+- Vert–violet–vert–violet : V Vi V Vi dans l’historique après validation.
+- Banc tests-api.html : 18 groupes API réussis. Affichage final
+  « SUCCÈS : API et interface synchronisées. »
+
+Premier passage Node.js 24.24.0 sur la base publiée
+- node tests.cjs : 6 561 paires et 18 groupes API réussis.
+- node tests-pwa.cjs : contrôles PWA réussis, avec simulations identifiées.
+
+Vérification complémentaire du rendu local — 18 décembre 2026
+Node.js 24.24.0
+- node tests.cjs : contrôles directs du moteur et 21 groupes API réussis.
+- 1 679 616 paires secret–proposition sur les six couleurs : toutes réussies.
+- Tirages contrôlés, répétitions et tirages identiques successifs : réussis.
+- node tests-pwa.cjs : contrôles réussis (simulations explicites).
+Navigateur intégré, tests-api.html servi sur 127.0.0.1:8769
+- 21 groupes API réussis sur la véritable partie affichée.
+- Proposition UI incomplète refusée, compteur inchangé ; proposition UI
+  relue dans getState et proposition API affichée dans l’historique.
+- Refus visible et démarrage invalide sans modification de l’interface.
+- Nouvelle partie UI remet la même partie à zéro.
+- Défaite et victoire au dixième essai, validation bloquée, code caché en mode test.
+- Aucun débordement horizontal à 320 et 390 px.
+- Accords du résumé vérifiés pour 0/0, 2/2 et 1/1.
+- Résultat : « SUCCÈS : API et interface synchronisées. »
+
+Périmètre
+- Aucun échec dans cette exécution.
+- Essai smartphone et vérification sur GitHub Pages documentés séparément.
+- Outil de test de l’enseignant et installation sur ordinateur hors périmètre.
